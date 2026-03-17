@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 3\\ASP_ejercicios\\Practica3_ASP1_6439059\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD5BC5C8-28AA-4C0E-B2E2-D8A42AD7FECA}|Practica3_ASP1_6439059\\Practica3_ASP1_6439059.csproj|c:\\users\\analu\\onedrive\\escritorio\\practica 3\\asp_ejercicios\\practica3_asp1_6439059\\practica3_asp1_6439059\\ejercicio1_p3.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD5BC5C8-28AA-4C0E-B2E2-D8A42AD7FECA}|Practica3_ASP1_6439059\\Practica3_ASP1_6439059.csproj|solutionrelative:practica3_asp1_6439059\\ejercicio1_p3.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD5BC5C8-28AA-4C0E-B2E2-D8A42AD7FECA}|Practica3_ASP1_6439059\\Practica3_ASP1_6439059.csproj|C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 3\\ASP_ejercicios\\Practica3_ASP1_6439059\\practica3_asp1_6439059\\ejercicio1_p3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AD5BC5C8-28AA-4C0E-B2E2-D8A42AD7FECA}|Practica3_ASP1_6439059\\Practica3_ASP1_6439059.csproj|solutionrelative:practica3_asp1_6439059\\ejercicio1_p3.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ejercicio1_p3.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 3\\ASP_ejercicios\\Practica3_ASP1_6439059\\Practica3_ASP1_6439059\\ejercicio1_p3.aspx.cs",
+              "RelativeDocumentMoniker": "Practica3_ASP1_6439059\\ejercicio1_p3.aspx.cs",
+              "ToolTip": "C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 3\\ASP_ejercicios\\Practica3_ASP1_6439059\\Practica3_ASP1_6439059\\ejercicio1_p3.aspx.cs",
+              "RelativeToolTip": "Practica3_ASP1_6439059\\ejercicio1_p3.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T02:55:43.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ejercicio1_p3.aspx",
+              "DocumentMoniker": "C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 3\\ASP_ejercicios\\Practica3_ASP1_6439059\\Practica3_ASP1_6439059\\ejercicio1_p3.aspx",
+              "RelativeDocumentMoniker": "Practica3_ASP1_6439059\\ejercicio1_p3.aspx",
+              "ToolTip": "C:\\Users\\analu\\OneDrive\\Escritorio\\Practica 3\\ASP_ejercicios\\Practica3_ASP1_6439059\\Practica3_ASP1_6439059\\ejercicio1_p3.aspx",
+              "RelativeToolTip": "Practica3_ASP1_6439059\\ejercicio1_p3.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-16T02:40:35.784Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
